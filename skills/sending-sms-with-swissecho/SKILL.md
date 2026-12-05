@@ -10,7 +10,7 @@ description: Sends SMS and WhatsApp messages from a Laravel for Go application w
 This skill covers the patterns and the traps. The swissecho README is the full reference for the exact version this application depends on: every gateway, every environment variable, and the current limits. Find it with:
 
 ```sh
-.agents/skills/sending-sms-with-swissecho/scripts/readme-path.sh
+sh .agents/skills/sending-sms-with-swissecho/scripts/readme-path.sh
 ```
 
 Never guess swissecho APIs from the PHP package or the Rust crate of the same name. The Go package is a different API.
